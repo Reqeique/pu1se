@@ -12,8 +12,8 @@
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="screenshots/image.png" alt="Dashboard Screen" width="300" style="border-radius: 16px; margin: 10px;" />
-  <img src="screenshots/image0.png" alt="Focus Timer Screen" width="300" style="border-radius: 16px; margin: 10px;" />
+  <img src="screenshots/image0.png" alt="Dashboard Screen" width="300" style="border-radius: 16px; margin: 10px;" />
+  <img src="screenshots/image.png" alt="Focus Timer Screen" width="300" style="border-radius: 16px; margin: 10px;" />
 </p>
 
 ---
@@ -50,7 +50,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/PU1SE.git
+   git clone https://github.com/Reqeique/PU1SE.git
    ```
 2. **Open in Android Studio**
    - Requires Android Studio Koala or newer.
@@ -67,5 +67,5 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 ---
 
 <p align="center">
-  Calculated with ❤️ by <a href="https://github.com/reqeique">Ananiya</a>
+  Calculated with ❤️ by <a href="https://github.com/reqeique">Reqeique</a>
 </p>
